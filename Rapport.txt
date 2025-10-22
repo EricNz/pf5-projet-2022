@@ -1,0 +1,54 @@
+Eric NZABA 21957963
+Rasmie HADJI 71805825
+Project ID: 5751
+
+
+
+---------------------------------------------------------------
+                      FONCTIONNALITEES
+---------------------------------------------------------------
+
+Concernant la Partie I, nous avons tout d'abord implémenté l'état initial d'une partie et la représentation des états, cependant nous 
+n'avons pas réalisé l'historique des coup ramenant à un état.
+La validation d'un fichier a été implémenté mais pas dans son entièreté et la création de la permutation a été implémenté entièrement.
+
+Concernant la Partie II, nous avons tenté d'implémenter quelques fonctions en rapport 
+avec cette partie en revanche toutes les fonctionnalités ne sont pas implémenté.
+L'option search n'est donc pas utilisable dans le main.
+
+---------------------------------------------------------------
+                    COMPILATION ET EXECUTION
+---------------------------------------------------------------
+
+Afin de compiler notre projet, il est nécessaire d'effectuer cette ligne de commande : 
+Le projet est exécutable en utilisant : ./run <mode de jeu>.<permutation> <-check ou -search> <nom du fichier>
+
+---------------------------------------------------------------
+                    DECOUPAGE MODULAIRE
+---------------------------------------------------------------
+
+Les modules ajoutés au dépôt initial sont Game.ml, Solution.ml, Annexe.ml.
+Game.ml -> Ce fichier s'occupe de l'état initial d'une partie, l'initialisation des états en fonction du jeu choisis et l'actualisation de la partie.
+Solution.ml -> Ce fichier s'occupe des différents déplacements des cartes au bon endroit et la lecture des fichiers solution de la Partie I.2
+Annexe.ml ->  Ce fichier regroupe plusieurs fonctions que l'on va utiliser dans notre projet. On fait appel à ces fonctions dans
+ce fichier pour les utiliser.
+Il y a eu des changement au sein de du module XpatRandom déjà présent initialement dans le but de répondre à l'attente fonctionnel
+de ce fichier et pouvoir ainsi s'occuper de la création de la permutation la Partie I.3.
+De plus, il y a eu aussi des changement au sein du module XpatSolver dans le but configurer le bon lancement et déroulement du jeu.
+
+
+---------------------------------------------------------------
+                    ORGANISATION DU TRVAIL
+---------------------------------------------------------------
+
+Au sujet de la manière utilisée pour effectuer ce projet, nous travaillions la majorité du temps sur la Plateforme Discord pour 
+être en direct et pouvoir travailler ensemble ou bien à la bibliothèque.
+Le seul ordinateur fonctionnel était celui de Eric NZABA, l'avancé du projet se faisait donc à travers son ordinateur.
+
+---------------------------------------------------------------
+                            MISC
+---------------------------------------------------------------
+
+Nous n'avons pas réussis à régler nos problèmes de la Partie I mais nous avons quand même essayé d'implémenter la Partie II.
+
+
